@@ -2,9 +2,9 @@
 
 # Olá, eu sou o Ricardo 👋
 
-**Cybersecurity Intern · Data Engineer · Data Science & Urbanism Undergrad**
+**Cybersecurity Intern · Data Engineer · Data Science & Urbanism(and Architecture) Undergrad**
 
-![Palmeiras](https://img.shields.io/badge/torcida-palmeirista-006437?style=flat-square&logo=data:image/png;base64,)
+![Palmeiras](https://img.shields.io/badge/torcida-palmeiras-006437?style=flat-square&logo=data:image/png;base64,)
 ![Lifting](https://img.shields.io/badge/low%20volume%20lifting-enthusiast-blueviolet?style=flat-square)
 ![Location](https://img.shields.io/badge/foco-infra%20%26%20seguran%C3%A7a-informational?style=flat-square)
 
@@ -16,7 +16,7 @@
 
 - 🔐 Estagiário de cibersegurança, com foco em diagnóstico de incidentes, infraestrutura
   e operações de N1/N2.
-- 📊 Engenheiro de dados e graduando em Ciência de Dados e Urbanismo.
+- 📊 Engenheiro de dados e graduando em Ciência de Dados e Urbanismo(e Arquitetura).
 - ⚽ Palmeirista epistemológico (sim, com rigor metodológico).
 - 🏋️ Adepto do low volume lifting.
 - 🧠 Gosto de transformar conhecimento tácito em processo documentado — POPs, RDMs,
@@ -33,9 +33,6 @@
   — Análise de dados aplicada ao meu time do coração.
 - 🧩 **[dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits)**
   — Gamificação de hábitos no estilo RPG.
-- 📚 **[computer-science-br](https://github.com/richasrichasrichas/computer-science-br)**
-  — Comunidade brasileira open source inspirada na OSSU, com foco em abertura e
-  acessibilidade no ensino de CS.
 
 ### Stack & ferramentas
 
