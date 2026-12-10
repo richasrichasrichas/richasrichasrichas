@@ -1,10 +1,10 @@
 <div align="center">
 
-# Olá, eu sou o Ricardo 👋
+# Meu nome é Ricardo, bem vindo ao meu perfil!!! 
 
-**Cybersecurity Intern · aspirante a Red Team/Pentest · Data Engineer**
+**Cybersecurity Intern · aspirante a Pentester · Data Engineer**
 
-![Palmeiras](https://img.shields.io/badge/torcida-palmeiras-006437?style=flat-square&logo=data:image/png;base64,)
+![Palmeiras](https://img.shields.io/badge/time-palmeiras-006437?style=flat-square&logo=data:image/png;base64,)
 ![Lifting](https://img.shields.io/badge/low%20volume%20lifting-enthusiast-blueviolet?style=flat-square)
 ![Focus](https://img.shields.io/badge/foco-red%20team%20%26%20redes-critical?style=flat-square)
 
@@ -12,28 +12,21 @@
 
 ---
 
-### Sobre mim
+### whoami
 
-- 🔐 Estagiário de cibersegurança, migrando de operação N1/N2 (blue team/infra) para o
-  lado ofensivo — estudando red teaming, pentest e exploração de vulnerabilidades.
-- 🌐 Obcecado por entender redes de verdade: do cabo e do switch até a camada 7, porque
-  não existe ataque ou defesa que faça sentido sem dominar o que está acontecendo no
-  fio.
-- 📊 Engenheiro de dados e graduando em Ciência de Dados e Urbanismo (e Arquitetura).
-- ⚽ Palmeirista epistemológico (sim, com rigor metodológico).
-- 🏋️ Adepto do low volume lifting.
+- estagiário em SOC/NOC N1, focado em entender como o pacote sai de um endpoint e chega ao outro.
+- obcecado em quebrar sistemas e descobrir falhas, lacunas e entender tudo de dentro pra fora.
+- wannabe engenheiro de dados, atualmente graduando em Ciência de dados e Urbanismo(e Arquitetura).
+- adm de um grupo de football manager 2012 e atualmente treinador do Southport F.C no FM23.
+- palmeirista epistemológico(sim, com rigor metodológico), amendoim e corneta como todo torcedor de verdade.
+- entusiasta da metodologia de treino baseada em evidências.
 
 ### No que estou estudando agora
 
-- 🎯 **Red Teaming & Pentest** — metodologia de engajamento (recon, enumeração,
-  exploração, pós-exploração, relatório), OSCP-style labs, CTFs.
-- 🕸️ **Redes** — TCP/IP a fundo, roteamento, switching, troubleshooting de camada
-  física/enlace, análise de tráfego (Wireshark/tcpdump).
-- 🛡️ **Cybersecurity ofensiva** — Active Directory attacks, web app pentest (OWASP
-  Top 10), privilege escalation em Linux/Windows.
-- 🧰 Ferramentas que ando usando: Nmap, Burp Suite, Metasploit, Wireshark,
-  BloodHound, Hydra/John the Ripper, plataformas de prática (HackTheBox,
-  TryHackMe).
+- **Red Teaming & Pentest**
+- **Redes**
+- **Cybersec ofensiva**
+- **IA e dados**
 
 ### O que eu ando construindo
 
@@ -67,6 +60,6 @@
 
 <div align="center">
 
-*"Pra invadir direito, primeiro entenda como o pacote chega."*
+*"That's a trick question, you would use a man in the middle with PineAPs."*
 
 </div>
