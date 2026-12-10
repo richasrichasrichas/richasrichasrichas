@@ -30,11 +30,6 @@
 
 ### O que eu ando construindo
 
-- 🛡️ **[POP-IMMUNITY-INTELLIGENCE](https://github.com/richasrichasrichas/POP-IMMUNITY-INTELLIGENCE)**
-  — Procedimentos Operacionais Padrão (POP) e Requisições de Mudança (RDM) para
-  diagnóstico e resposta a incidentes de TI, infraestrutura e segurança. Repositório
-  interno da Immunity Intelligence LTDA — base de blue team que uso como referência
-  para entender o outro lado do tabuleiro.
 - ⚽ **[PALMEIRAS-EM-NUMEROS-2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0)**
   — Análise de dados aplicada ao meu time do coração.
 - 🧩 **[dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits)**
