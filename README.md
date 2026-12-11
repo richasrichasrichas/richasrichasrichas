@@ -6,7 +6,7 @@
 
 Sou estagiário em SOC/NOC N1 e me puxa o que dá errado no meio do caminho: o pacote que sai de um endpoint e some antes de chegar no outro. Gosto de quebrar sistemas pra entender tudo de dentro pra fora, e é por isso que estou me preparando pra virar pentester. Em paralelo, faço Ciência de Dados e Urbanismo (e Arquitetura), de olho em engenharia de dados.
 
-Urbanismo e redes são o mesmo problema visto em escalas diferentes: fluxo, gargalo e planta. Por isso o meu simulador de Wi‑Fi começa pela planta do prédio.
+Urbanismo e redes são o mesmo problema visto em escalas diferentes: fluxo, gargalo e planta.
 
 Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor metodológico, e entusiasta de treino de baixo volume baseado em evidência.
 
@@ -26,7 +26,7 @@ Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor m
 | | |
 |---|---|
 | **estudando** | red team, pentest e segurança ofensiva. IA e dados por fora |
-| **construindo** | o [lab-redes](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele |
+| **construindo** | projetos de redes, dados e app, listados logo abaixo |
 | **treinando** | baixo volume, com evidência |
 | **usando** | Arch com Hyprland (btw) |
 | **jogando** | FM23, de Southport. Também sou adm de um grupo de FM 2012 |
@@ -37,7 +37,7 @@ Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor m
 
 | área | projeto | o que é | feito com |
 |---|---|---|---|
-| redes | [lab-redes](https://github.com/richasrichasrichas/lab-redes) | Simulador de redes Wi‑Fi no estilo Packet Tracer: CSMA/CA a 1 µs, paredes, interferência, roaming, AP falso e um modo Blue Team em que você investiga um chamado de helpdesk. | Python, PyQt6 |
+| redes | [lab-redes](https://github.com/richasrichasrichas/lab-redes) | Simulador de redes Wi‑Fi no estilo Packet Tracer, com um modo Blue Team. | Python, PyQt6 |
 | redes | [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico) | POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada. | Markdown, HTML |
 | dados | [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0) | Bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo. | Python |
 | dados | [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
@@ -70,7 +70,7 @@ já mexi:
 
 Hi, I'm Ricardo: SOC/NOC L1 intern, aspiring pentester, data science and urbanism undergrad. I'm drawn to whatever goes wrong between two endpoints, I like breaking systems to understand them from the inside out, urbanism and networks feel like the same problem at different scales, I use Arch (btw), and I support Palmeiras with methodological rigor.
 
-Right now I'm studying red teaming and pentesting, and building [lab-redes](https://github.com/richasrichasrichas/lab-redes) to watch Wi‑Fi at work instead of only reading about it. The projects above are the rest of my GitHub: a Wi‑Fi runbook, a habits RPG, a Palmeiras stats bot and a young-player scout.
+Right now I'm studying red teaming and pentesting, and building projects in networks, data and apps, listed above: a Wi‑Fi simulator, a Wi‑Fi runbook, a habits RPG, a Palmeiras stats bot and a young-player scout.
 
 </details>
 
