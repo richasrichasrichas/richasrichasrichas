@@ -46,11 +46,6 @@
 ![Shell](https://img.shields.io/badge/-Shell%2FBash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### GitHub stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=richasrichasrichas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=richasrichasrichas&theme=tokyonight&hide_border=true" alt="GitHub streak" width="48%" />
-
 ---
 
 <div align="center">
