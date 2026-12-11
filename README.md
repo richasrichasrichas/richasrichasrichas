@@ -1,10 +1,6 @@
-<div align="center">
-
-# oi, meu nome é Ricardo
-
-<img src="assets/fita.svg" alt="Etiqueta de fita crepe escrita com marcador: Ricardo, estagiário SOC/NOC nível 1, pentester em construção, github.com/richasrichasrichas" width="760">
-
-</div>
+<h1 align="center">
+  <img src="assets/fitas.svg" alt="oi, meu nome é Ricardo. Estagiário SOC/NOC nível 1, pentester em construção. github.com/richasrichasrichas" width="760">
+</h1>
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
