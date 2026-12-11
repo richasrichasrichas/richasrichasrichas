@@ -2,8 +2,6 @@
   <img src="assets/fitas.svg" alt="oi, meu nome é Ricardo. Estagiário SOC/NOC nível 1, pentester em construção. github.com/richasrichasrichas" width="760">
 </h1>
 
-<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
-
 Sou estagiário em SOC/NOC N1 e me puxa o que dá errado no meio do caminho: o pacote que sai de um endpoint e some antes de chegar no outro. Gosto de quebrar sistemas pra entender tudo de dentro pra fora, e é por isso que estou me preparando pra virar pentester. Em paralelo, faço Ciência de Dados e Urbanismo (e Arquitetura), de olho em engenharia de dados.
 
 Urbanismo e redes são o mesmo problema visto em escalas diferentes: fluxo, gargalo e planta.
@@ -19,7 +17,7 @@ Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor m
 - dados e urbanismo
 - Palmeiras, Football Manager e treino com evidência
 
-<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+<p align="center"><img src="assets/fita-pintor.svg" alt="" width="760"></p>
 
 ### agora (dez/2026)
 
@@ -31,8 +29,6 @@ Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor m
 | **usando** | Arch com Hyprland (btw) |
 | **jogando** | FM23, de Southport. Também sou adm de um grupo de FM 2012 |
 
-<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
-
 ### o que ando construindo
 
 | área | projeto | o que é | feito com |
@@ -43,7 +39,7 @@ Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor m
 | dados | [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
 | app | [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits) | Hábitos como RPG. | Go, PostgreSQL, SwiftUI |
 
-<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+<p align="center"><img src="assets/fita-isolante.svg" alt="" width="760"></p>
 
 ### stack
 
@@ -63,7 +59,7 @@ já mexi:
 ![Docker](https://img.shields.io/badge/-Docker-6b7280?style=flat-square&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/-Power%20BI-6b7280?style=flat-square)
 
-<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+<p align="center"><img src="assets/fita-durex.svg" alt="" width="760"></p>
 
 <details>
 <summary>English</summary>
