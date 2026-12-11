@@ -1,16 +1,13 @@
 <div align="center">
 
-# oi, eu sou o Ricardo
+# oi, meu nome é Ricardo
 
-**estagiário de cybersec · aspirante a pentester · wannabe engenheiro de dados**
-
-![Palmeiras](https://img.shields.io/badge/time-palmeiras-006437?style=flat-square)
-![Lifting](https://img.shields.io/badge/low%20volume%20lifting-enthusiast-blueviolet?style=flat-square)
-![Foco](https://img.shields.io/badge/foco-red%20team%20%26%20redes-critical?style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cartao-escuro.svg">
+  <img src="assets/cartao-claro.svg" alt="Ficha de Ricardo Abdalla, no estilo Football Manager: estagiário de SOC/NOC N1, aspirante a pentester, palmeirista epistemológico. github.com/richasrichasrichas" width="760">
+</picture>
 
 </div>
-
----
 
 ### whoami
 
