@@ -13,21 +13,19 @@
 
 ### whoami
 
-- estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro, e o que dá errado no meio.
-- gosto de quebrar sistemas pra descobrir falhas e lacunas e entender tudo de dentro pra fora.
+- estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro e o que dá errado no meio.
+- gosto de quebrar sistemas pra entender tudo de dentro pra fora.
 - graduando em Ciência de Dados e Urbanismo (e Arquitetura), de olho em virar engenheiro de dados.
-- palmeirista epistemológico (sim, com rigor metodológico), amendoim e corneta como todo torcedor de verdade.
-- treino com baixo volume e metodologia baseada em evidência.
-- no Football Manager: adm de um grupo de FM 2012 e treinador do Southport F.C. no FM23.
+- torcedor de verdade: amendoim e corneta, mas com rigor metodológico.
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 ### agora (dez/2026)
 
-- **estudando:** red team e pentest, redes de ponta a ponta, segurança ofensiva. IA e dados por fora.
-- **construindo:** [um simulador de redes Wi‑Fi](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele.
+- **estudando:** red team, pentest e segurança ofensiva. IA e dados por fora.
+- **construindo:** o [lab-redes](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele.
 - **treinando:** baixo volume, com evidência.
-- **jogando:** FM23, de Southport.
+- **jogando:** FM23, de Southport. Também sou adm de um grupo de FM 2012.
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
@@ -45,42 +43,30 @@
 
 ### stack
 
-**no dia a dia:** Linux · Python · Git · Shell
-**estudando:** Nmap · Wireshark · Burp Suite · Metasploit
-**já mexi:** Go · SwiftUI · PostgreSQL · Docker · Power BI
+![Linux](https://img.shields.io/badge/-Linux-006437?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-006437?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-006437?style=flat-square&logo=git&logoColor=white)
+![Shell](https://img.shields.io/badge/-Shell-006437?style=flat-square&logo=gnu-bash&logoColor=white)
+![Nmap](https://img.shields.io/badge/-Nmap-006437?style=flat-square)
+![Wireshark](https://img.shields.io/badge/-Wireshark-006437?style=flat-square&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-006437?style=flat-square)
+![Metasploit](https://img.shields.io/badge/-Metasploit-006437?style=flat-square&logo=metasploit&logoColor=white)
+
+já mexi:
+![Go](https://img.shields.io/badge/-Go-6b7280?style=flat-square&logo=go&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/-SwiftUI-6b7280?style=flat-square&logo=swift&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-6b7280?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-6b7280?style=flat-square&logo=docker&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-6b7280?style=flat-square)
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 <details>
 <summary>English</summary>
 
-### whoami
+Hi, I'm Ricardo: SOC/NOC L1 intern, aspiring pentester, data science and urbanism undergrad. I like breaking systems to understand them from the inside out, and I support Palmeiras with methodological rigor.
 
-- SOC/NOC L1 intern, trying to understand how a packet leaves one endpoint and reaches the other, and what goes wrong in between.
-- I like breaking systems to find flaws and gaps and to understand things from the inside out.
-- Undergrad in Data Science and Urbanism (and Architecture), aiming to become a data engineer.
-- Epistemological Palmeiras fan (yes, with methodological rigor), peanuts and heckling included.
-- Low-volume, evidence-based lifting.
-- Football Manager: admin of an FM 2012 group and manager of Southport F.C. in FM23.
-
-### now (Dec 2026)
-
-- **studying:** red team and pentest, networks end to end, offensive security. AI and data on the side.
-- **building:** [a Wi‑Fi network simulator](https://github.com/richasrichasrichas/lab-redes), to watch the air at work instead of just reading about it.
-- **lifting:** low volume, evidence-based.
-- **playing:** FM23, as Southport.
-
-### what I'm building
-
-- [lab-redes](https://github.com/richasrichasrichas/lab-redes): Packet Tracer-style Wi‑Fi simulator (Python + PyQt6) with 1 µs CSMA/CA, walls, interference, roaming, evil twin and a Blue Team mode.
-- [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico): "slow Wi‑Fi" runbook, from physical-layer signal to evil twin and forged deauth checks.
-- [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits): habits as an RPG. Go + PostgreSQL API and a SwiftUI iOS client.
-- [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0): X bot posting Palmeiras stats on off days and match previews on game days.
-- [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid): FBref and SofaScore scraper that rates young players to find the next wonderkid.
-
-**daily:** Linux · Python · Git · Shell
-**studying:** Nmap · Wireshark · Burp Suite · Metasploit
-**have touched:** Go · SwiftUI · PostgreSQL · Docker · Power BI
+Right now I'm studying red teaming and pentesting, and building [lab-redes](https://github.com/richasrichasrichas/lab-redes) to watch Wi‑Fi at work instead of only reading about it. The projects above are the rest of my GitHub: a Wi‑Fi runbook, a habits RPG, a Palmeiras stats bot and a young-player scout.
 
 </details>
 
