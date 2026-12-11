@@ -1,12 +1,12 @@
 <div align="center">
 
-# Meu nome é Ricardo, bem vindo ao meu perfil!!! 
+# oi, eu sou o Ricardo 👋
 
-**Cybersecurity Intern · aspirante a Pentester · Data Engineer**
+**estagiário de cybersec · aspirante a pentester · wannabe engenheiro de dados**
 
-![Palmeiras](https://img.shields.io/badge/time-palmeiras-006437?style=flat-square&logo=data:image/png;base64,)
+![Palmeiras](https://img.shields.io/badge/time-palmeiras-006437?style=flat-square)
 ![Lifting](https://img.shields.io/badge/low%20volume%20lifting-enthusiast-blueviolet?style=flat-square)
-![Focus](https://img.shields.io/badge/foco-red%20team%20%26%20redes-critical?style=flat-square)
+![Foco](https://img.shields.io/badge/foco-red%20team%20%26%20redes-critical?style=flat-square)
 
 </div>
 
@@ -14,19 +14,19 @@
 
 ### whoami
 
-- estagiário em SOC/NOC N1, focado em entender como o pacote sai de um endpoint e chega ao outro.
-- obcecado em quebrar sistemas e descobrir falhas, lacunas e entender tudo de dentro pra fora.
-- wannabe engenheiro de dados, atualmente graduando em Ciência de dados e Urbanismo(e Arquitetura).
-- adm de um grupo de football manager 2012 e atualmente treinador do Southport F.C no FM23.
-- palmeirista epistemológico(sim, com rigor metodológico), amendoim e corneta como todo torcedor de verdade.
-- entusiasta da metodologia de treino baseada em evidências.
+- estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro, e o que dá errado no meio.
+- gosto de quebrar sistema pra descobrir falhas e lacunas e entender tudo de dentro pra fora.
+- graduando em Ciência de Dados e Urbanismo (e Arquitetura), de olho em virar engenheiro de dados.
+- palmeirista epistemológico (sim, com rigor metodológico), amendoim e corneta como todo torcedor de verdade.
+- treino com baixo volume e metodologia baseada em evidência.
+- no Football Manager: adm de um grupo de FM 2012 e treinador do Southport F.C. no FM23.
 
-### No que estou estudando agora
+### agora (dez/2026)
 
-- **Red Teaming & Pentest**
-- **Redes**
-- **Cybersec ofensiva**
-- **IA e dados**
+- 🔎 **estudando:** red team e pentest, redes de ponta a ponta, segurança ofensiva. IA e dados por fora.
+- 🛠 **construindo:** [um simulador de redes Wi‑Fi](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele.
+- 🏋 **treinando:** baixo volume, com evidência.
+- 🎮 **jogando:** FM23, de Southport.
 
 ### O que eu ando construindo
 
@@ -35,16 +35,11 @@
 - 🧩 **[dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits)**
   — Gamificação de hábitos no estilo RPG.
 
-### Stack & ferramentas
+### stack
 
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nmap](https://img.shields.io/badge/-Nmap-000000?style=flat-square&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![BurpSuite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square)
-![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/-Shell%2FBash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+**no dia a dia:** Linux · Python · Git · Shell
+**estudando:** Nmap · Wireshark · Burp Suite · Metasploit
+**já mexi:** Go · SwiftUI · PostgreSQL · Docker · Power BI
 
 ---
 
