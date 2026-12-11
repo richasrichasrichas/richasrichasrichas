@@ -9,6 +9,8 @@
 
 </div>
 
+<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+
 ### whoami
 
 - estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro, e o que dá errado no meio.
@@ -18,6 +20,8 @@
 - treino com baixo volume e metodologia baseada em evidência.
 - no Football Manager: adm de um grupo de FM 2012 e treinador do Southport F.C. no FM23.
 
+<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+
 ### agora (dez/2026)
 
 - **estudando:** red team e pentest, redes de ponta a ponta, segurança ofensiva. IA e dados por fora.
@@ -25,17 +29,19 @@
 - **treinando:** baixo volume, com evidência.
 - **jogando:** FM23, de Southport.
 
+<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
+
 ### o que ando construindo
 
-**[lab-redes](https://github.com/richasrichasrichas/lab-redes)**: simulador de redes Wi‑Fi no estilo Packet Tracer (Python + PyQt6). CSMA/CA com passo de 1 µs, paredes, interferência, roaming, AP falso e um modo Blue Team em que você investiga um chamado de helpdesk.
+| projeto | o que é | feito com |
+|---|---|---|
+| [lab-redes](https://github.com/richasrichasrichas/lab-redes) | Simulador de redes Wi‑Fi no estilo Packet Tracer: CSMA/CA a 1 µs, paredes, interferência, roaming, AP falso e um modo Blue Team em que você investiga um chamado de helpdesk. | Python, PyQt6 |
+| [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico) | POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada. | Markdown, HTML |
+| [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits) | Hábitos como RPG. | Go, PostgreSQL, SwiftUI |
+| [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0) | Bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo. | Python |
+| [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
 
-**[redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico)**: POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada.
-
-**[dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits)**: hábitos como RPG. API em Go + PostgreSQL e cliente iOS em SwiftUI.
-
-**[Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0)**: bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo.
-
-**[Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid)**: scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque.
+<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 ### stack
 
@@ -43,7 +49,7 @@
 **estudando:** Nmap · Wireshark · Burp Suite · Metasploit
 **já mexi:** Go · SwiftUI · PostgreSQL · Docker · Power BI
 
----
+<p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 <details>
 <summary>English</summary>
