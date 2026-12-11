@@ -2,10 +2,7 @@
 
 # oi, meu nome é Ricardo
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cartao-escuro.svg">
-  <img src="assets/cartao-claro.svg" alt="Cartão de visita de Ricardo Abdalla: estagiário de SOC/NOC N1 e aspirante a pentester. Defesa: Linux, redes, Wi-Fi, Blue Team. Ofensiva: red team, pentest, Nmap, Wireshark, Burp Suite, Metasploit. Dados: Python, ciência de dados, Power BI. github.com/richasrichasrichas" width="760">
-</picture>
+<img src="assets/fita.svg" alt="Etiqueta de fita crepe escrita com marcador: Ricardo, estagiário SOC/NOC nível 1, pentester em construção, github.com/richasrichasrichas" width="760">
 
 </div>
 
