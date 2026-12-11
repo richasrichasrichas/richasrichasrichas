@@ -15,7 +15,7 @@
 ### whoami
 
 - estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro, e o que dá errado no meio.
-- gosto de quebrar sistema pra descobrir falhas e lacunas e entender tudo de dentro pra fora.
+- gosto de quebrar sistemas pra descobrir falhas e lacunas e entender tudo de dentro pra fora.
 - graduando em Ciência de Dados e Urbanismo (e Arquitetura), de olho em virar engenheiro de dados.
 - palmeirista epistemológico (sim, com rigor metodológico), amendoim e corneta como todo torcedor de verdade.
 - treino com baixo volume e metodologia baseada em evidência.
