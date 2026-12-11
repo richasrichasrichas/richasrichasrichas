@@ -48,6 +48,39 @@
 
 ---
 
+<details>
+<summary>English</summary>
+
+### whoami
+
+- SOC/NOC L1 intern, trying to understand how a packet leaves one endpoint and reaches the other, and what goes wrong in between.
+- I like breaking systems to find flaws and gaps and to understand things from the inside out.
+- Undergrad in Data Science and Urbanism (and Architecture), aiming to become a data engineer.
+- Epistemological Palmeiras fan (yes, with methodological rigor), peanuts and heckling included.
+- Low-volume, evidence-based lifting.
+- Football Manager: admin of an FM 2012 group and manager of Southport F.C. in FM23.
+
+### now (Dec 2026)
+
+- **studying:** red team and pentest, networks end to end, offensive security. AI and data on the side.
+- **building:** [a Wi‑Fi network simulator](https://github.com/richasrichasrichas/lab-redes), to watch the air at work instead of just reading about it.
+- **lifting:** low volume, evidence-based.
+- **playing:** FM23, as Southport.
+
+### what I'm building
+
+- [lab-redes](https://github.com/richasrichasrichas/lab-redes): Packet Tracer-style Wi‑Fi simulator (Python + PyQt6) with 1 µs CSMA/CA, walls, interference, roaming, evil twin and a Blue Team mode.
+- [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico): "slow Wi‑Fi" runbook, from physical-layer signal to evil twin and forged deauth checks.
+- [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits): habits as an RPG. Go + PostgreSQL API and a SwiftUI iOS client.
+- [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0): X bot posting Palmeiras stats on off days and match previews on game days.
+- [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid): FBref and SofaScore scraper that rates young players to find the next wonderkid.
+
+**daily:** Linux · Python · Git · Shell
+**studying:** Nmap · Wireshark · Burp Suite · Metasploit
+**have touched:** Go · SwiftUI · PostgreSQL · Docker · Power BI
+
+</details>
+
 <div align="center">
 
 *"That's a trick question, you would use a man in the middle with PineAPs."*
