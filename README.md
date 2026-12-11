@@ -11,33 +11,40 @@
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
-### whoami
+Sou estagiário em SOC/NOC N1 e passo o tempo tentando entender como o pacote sai de um endpoint, chega no outro e o que dá errado no meio. Gosto de quebrar sistemas pra entender tudo de dentro pra fora, e é por isso que estou me preparando pra virar pentester. Em paralelo, faço Ciência de Dados e Urbanismo (e Arquitetura), de olho em engenharia de dados.
 
-- estagiário em SOC/NOC N1, tentando entender como o pacote sai de um endpoint e chega no outro e o que dá errado no meio.
-- gosto de quebrar sistemas pra entender tudo de dentro pra fora.
-- graduando em Ciência de Dados e Urbanismo (e Arquitetura), de olho em virar engenheiro de dados.
-- torcedor de verdade: amendoim e corneta, mas com rigor metodológico.
+Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor metodológico, e entusiasta de treino de baixo volume baseado em evidência.
+
+### me chame pra falar de
+
+- redes e Wi‑Fi
+- pentest e red team
+- SOC/NOC e Blue Team
+- dados e urbanismo
+- Palmeiras, Football Manager e treino com evidência
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 ### agora (dez/2026)
 
-- **estudando:** red team, pentest e segurança ofensiva. IA e dados por fora.
-- **construindo:** o [lab-redes](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele.
-- **treinando:** baixo volume, com evidência.
-- **jogando:** FM23, de Southport. Também sou adm de um grupo de FM 2012.
+| | |
+|---|---|
+| **estudando** | red team, pentest e segurança ofensiva. IA e dados por fora |
+| **construindo** | o [lab-redes](https://github.com/richasrichasrichas/lab-redes), pra ver o ar funcionando em vez de só ler sobre ele |
+| **treinando** | baixo volume, com evidência |
+| **jogando** | FM23, de Southport. Também sou adm de um grupo de FM 2012 |
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
 ### o que ando construindo
 
-| projeto | o que é | feito com |
-|---|---|---|
-| [lab-redes](https://github.com/richasrichasrichas/lab-redes) | Simulador de redes Wi‑Fi no estilo Packet Tracer: CSMA/CA a 1 µs, paredes, interferência, roaming, AP falso e um modo Blue Team em que você investiga um chamado de helpdesk. | Python, PyQt6 |
-| [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico) | POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada. | Markdown, HTML |
-| [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits) | Hábitos como RPG. | Go, PostgreSQL, SwiftUI |
-| [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0) | Bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo. | Python |
-| [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
+| área | projeto | o que é | feito com |
+|---|---|---|---|
+| redes | [lab-redes](https://github.com/richasrichasrichas/lab-redes) | Simulador de redes Wi‑Fi no estilo Packet Tracer: CSMA/CA a 1 µs, paredes, interferência, roaming, AP falso e um modo Blue Team em que você investiga um chamado de helpdesk. | Python, PyQt6 |
+| redes | [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico) | POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada. | Markdown, HTML |
+| dados | [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0) | Bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo. | Python |
+| dados | [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
+| app | [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits) | Hábitos como RPG. | Go, PostgreSQL, SwiftUI |
 
 <p align="center"><img src="assets/linha.svg" alt="" width="640"></p>
 
