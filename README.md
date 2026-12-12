@@ -20,7 +20,7 @@ Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint 
 | | |
 |---|---|
 | **estudando** | red team, pentest e segurança ofensiva. IA e dados por fora |
-| **construindo** | projetos de redes, dados e app, listados logo abaixo |
+| **construindo** | projetos de redes, dados e app, listados logo abaixo. O mais ativo é o Kheiron, que uso todo dia |
 | **usando** | Arch com Hyprland (btw) |
 | **jogando** | FM23, de Southport. Também sou adm de um grupo de FM 2012 |
 
@@ -32,6 +32,7 @@ Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint 
 | redes | [redes-wifi-diagnostico](https://github.com/richasrichasrichas/redes-wifi-diagnostico) | POP de "Wi‑Fi lento", do sinal na camada física até a checagem de evil twin e deauth forjado em toda chamada. | Markdown, HTML |
 | dados | [Palmeiras em Números 2.0](https://github.com/richasrichasrichas/PALMEIRAS-EM-NUMEROS-2.0) | Bot do X que posta estatística do Palmeiras nos dias sem jogo e um preview nos dias de jogo. | Python |
 | dados | [Project Wonderkid](https://github.com/richasrichasrichas/Project-Wonderkid) | Scraper de FBref e SofaScore que dá nota a jogadores jovens para achar o próximo craque. | Python, pandas, KivyMD |
+| app | [kheiron](https://github.com/richasrichasrichas/kheiron) | Agenda de tarefas com jogo para Linux: cada tarefa feita rende XP e sobe uma skill. Os dados ficam só no meu PC. | Python, GTK 3 |
 | app | [dungeons-and-habits](https://github.com/richasrichasrichas/dungeons-and-habits) | Hábitos como RPG. | Go, PostgreSQL, SwiftUI |
 
 <p align="center"><img src="assets/fita-isolante.svg" alt="" width="760"></p>
@@ -42,6 +43,7 @@ Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint 
 ![Python](https://img.shields.io/badge/-Python-006437?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-006437?style=flat-square&logo=git&logoColor=white)
 ![Shell](https://img.shields.io/badge/-Shell-006437?style=flat-square&logo=gnu-bash&logoColor=white)
+![GTK](https://img.shields.io/badge/-GTK-006437?style=flat-square&logo=gtk&logoColor=white)
 ![Nmap](https://img.shields.io/badge/-Nmap-006437?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-006437?style=flat-square&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-006437?style=flat-square)
@@ -61,7 +63,7 @@ já mexi:
 
 Hi, I'm Ricardo: SOC/NOC L1 intern, aspiring pentester, data science and urbanism undergrad. I'm drawn to whatever goes wrong between two endpoints, I like breaking systems to understand them from the inside out, urbanism and networks feel like the same problem at different scales, I use Arch (btw), and I support Palmeiras with methodological rigor.
 
-Right now I'm studying red teaming and pentesting, and building projects in networks, data and apps, listed above: a Wi‑Fi simulator, a Wi‑Fi runbook, a habits RPG, a Palmeiras stats bot and a young-player scout.
+Right now I'm studying red teaming and pentesting, and building projects in networks, data and apps, listed above: a Wi‑Fi simulator, a Wi‑Fi runbook, a habits RPG, a task manager with XP for Linux (Kheiron), a Palmeiras stats bot and a young-player scout.
 
 </details>
 
