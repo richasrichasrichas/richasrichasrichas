@@ -6,12 +6,12 @@ Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint 
 
 ### me chame pra falar de
 
-- redes e Wi‑Fi
-- Linux, Arch e dotfiles
-- pentest e red team
+- Redes, IoT e infraestrutura
+- DevOps e automações
+- Pentest e Red team
 - SOC/NOC e Blue Team
-- dados e urbanismo
-- Palmeiras, Football Manager e treino com evidência
+- Dados e Urbanismo
+- Palmeiras, Football Manager e todo lado estatístico do jogo
 
 <p align="center"><img src="assets/fita-pintor.svg" alt="" width="760"></p>
 
