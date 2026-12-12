@@ -21,7 +21,6 @@ Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint 
 |---|---|
 | **estudando** | red team, pentest e segurança ofensiva. IA e dados por fora |
 | **construindo** | projetos de redes, dados e app, listados logo abaixo |
-| **treinando** | baixo volume, com evidência |
 | **usando** | Arch com Hyprland (btw) |
 | **jogando** | FM23, de Southport. Também sou adm de um grupo de FM 2012 |
 
