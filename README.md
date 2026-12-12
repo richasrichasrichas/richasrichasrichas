@@ -2,11 +2,7 @@
   <img src="assets/fitas.svg" alt="oi, meu nome é Ricardo. Estagiário SOC/NOC nível 1, pentester em construção. github.com/richasrichasrichas" width="760">
 </h1>
 
-Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint e some antes de chegar no outro. Gosto de quebrar sistemas pra entender tudo de dentro pra fora, e é por isso que estou me preparando pra virar pentester. Em paralelo, faço Ciência de Dados e Urbanismo (e Arquitetura), de olho em engenharia de dados.
-
-Urbanismo e redes são o mesmo problema visto em escalas diferentes: fluxo, gargalo e planta.
-
-Longe do PC: palmeirista enjoado, amendoim e corneta.
+Me encanta o que dá errado no meio do caminho: o pacote que sai de um endpoint e some antes de chegar no outro. Gosto de quebrar sistemas pra entender tudo de dentro pra fora, e é por isso que estou me preparando pra virar pentester. 
 
 ### me chame pra falar de
 
