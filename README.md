@@ -6,7 +6,7 @@ Sou estagiário em SOC/NOC N1 e me puxa o que dá errado no meio do caminho: o p
 
 Urbanismo e redes são o mesmo problema visto em escalas diferentes: fluxo, gargalo e planta.
 
-Fora do computador: torcedor de verdade, com amendoim e corneta, mas com rigor metodológico, e entusiasta de treino de baixo volume baseado em evidência.
+Longe do PC: palmeirista enjoado, amendoim e corneta.
 
 ### me chame pra falar de
 
